@@ -4,10 +4,12 @@
 
 Por: Frederico Pissarra
 
+```
 i------------©
 ¦ ASSEMBLY I ¦
 È------------¥
 
+```
     A linguagem ASSEMBLY (e näo  assemblER!) dá medo em muita gente!
 Só näo sei porque!  As liguagens ditas de  "alto  nível"  säo  MUITO
 mais  complexas  que  o  assembly!   O  programador assembly tem que
@@ -154,11 +156,10 @@ forma mais abreviada de escrever um conjunto de bits.
     Note a base 10  nas  potências.   Faço  agora uma pergunta: Como
 representariamos o mesmo númer se tivessemos 16 dedos nas mäos?
 
-    >Primeiro teriamos que obter mais digitos...  0 até 9  näo  säo
+>Primeiro teriamos que obter mais digitos...  0 até 9  näo  säo
       suficientes.   Pegaremos mais 6 letras do alfabeto para suprir
       esta deficiencia.
-
-    >Segundo,  Tomemos  como  inspiraçäo  um  odômetro (equipamento
+>Segundo,  Tomemos  como  inspiraçäo  um  odômetro (equipamento
       disponível  em  qualquer  automóvel   -   é   o   medidor   de
       quilometragem!):  Quando  o  algarismo mais a direita (o menos
       significativo) chega a 9  e  é  incrementado, o que ocorre?...
