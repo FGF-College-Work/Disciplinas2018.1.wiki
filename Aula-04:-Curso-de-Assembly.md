@@ -454,12 +454,12 @@ memória para o video, preenchendo a tela com esses 4000 bytes:
 
 ```
 
-    Nota:  O  modificador  REP  só  pode  ser  preceder as seguintes
+Nota:  O  modificador  REP  só  pode  ser  preceder as seguintes
 instruçöes: MOVSB, MOVSW, STOSB,  STOSW, LODSB, LODSW, CMPSB, CMPSW,
 SCASB, SCASW, OUTSB, OUTSW, INSB, INSW.  As instruçöes nao vistas no
 texto acima seräo detalhadas mais tarde...
 
-    Existem   mais    algumas    instruçöes    de   manipulaçäo   de
+Existem   mais    algumas    instruçöes    de   manipulaçäo   de
 registradores/dados, bem como mais algumas de manipulaçäo de blocos.
 Que ficaräo para uma próxima mensagem.
 
