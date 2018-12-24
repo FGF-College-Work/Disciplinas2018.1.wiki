@@ -47,15 +47,18 @@ no modelamento de memória usado pelos PCs, funcionando sob o  MS-DOS
 (Windows,  OS/2,  UNIX,  etc...   usam  outro tipo de modelamento...
 MUITO MAIS COMPLICADO!).
 
+```
 i---------------------------------------------©
 ¦ Modelamento REAL da memória - A segmentaçäo ¦
 È---------------------------------------------¥
 
+```
     A memória de qualquer PC é dividida em segmentos.  Cada segmento
 tem 64k bytes  de  tamanho  (65536  bytes)  e  por mais estranho que
 pareça  os  segmentos  näo  säo  organizados  de  forma   sequencial
 (o  segmento seguinte näo começa logo após o anterior!).  Existe uma
 sobreposiçao.  De uma olhada:
+```
 
                                64k
     +-----------------------------------------------------+
@@ -68,6 +71,8 @@ sobreposiçao.  De uma olhada:
     +-------------+
        16     16
      bytes   bytes
+
+```
 
     O  segundo  segmento  começa   exatamente  16  bytes  depois  do
 primeiro.  Deu pra perceber que o inicio do  segundo  segmento  está
@@ -88,9 +93,12 @@ outros artigos.
     Na  realidade  a  CPU  faz  o  seguinte cálculo para encontrar o
 "endereço físico" ou "endereço efetivo" na memória:
 
+```
  +-----------------------------------------------------------------+
  ¦         ENDEREÇO-EFETIVO = (SEGMENTO * 16) + OFFSET             ¦
  +-----------------------------------------------------------------+
+
+```
 
     Ilustrando  a  complexidade   deste  esquema  de  endereçamento,
 podemos provar que existem  diversas  formas  de  especificarmos  um
@@ -116,10 +124,12 @@ de coisa.  O compilador toma conta da melhor forma de endereçamento.
 Mas, como a toda regra existe uma excessäo, a informaçäo acima  pode
 ser útil algum dia.
 
+```
 +-------------------------------------------------------------------+
 ¦ A BASE NUMÉRICA HEXADECIMAL E BINARIA (para os novatos...)        ¦
 +-------------------------------------------------------------------+
 
+```
     Alguns  talvez  näo  tenham  conhecimento  sobre as demais bases
 numéricas usadas na área informata.   É muito comum dizermos "código
 hexadecimal", mas o que significa?
@@ -137,17 +147,18 @@ multímetro!).   O  sistema  hexadecimal  também tem o seu lugar: é a
 forma mais abreviada de escrever um conjunto de bits.
 
     Em decimal, o número 1994, por exemplo, pode ser escrito como:
-
+```
        1994 = (1 * 10^3) + (9 * 10^2) + (9 * 10^1) + (4 * 10^0)
+```
 
     Note a base 10  nas  potências.   Faço  agora uma pergunta: Como
 representariamos o mesmo númer se tivessemos 16 dedos nas mäos?
 
-    ¦ Primeiro teriamos que obter mais digitos...  0 até 9  näo  säo
+    >Primeiro teriamos que obter mais digitos...  0 até 9  näo  säo
       suficientes.   Pegaremos mais 6 letras do alfabeto para suprir
       esta deficiencia.
 
-    ¦ Segundo,  Tomemos  como  inspiraçäo  um  odômetro (equipamento
+    >Segundo,  Tomemos  como  inspiraçäo  um  odômetro (equipamento
       disponível  em  qualquer  automóvel   -   é   o   medidor   de
       quilometragem!):  Quando  o  algarismo mais a direita (o menos
       significativo) chega a 9  e  é  incrementado, o que ocorre?...
@@ -165,12 +176,14 @@ exemplo.   A  regra  é   simples:   Divide-se   1994  por  16  (base
 hexadecimal) até que o quoeficiente seja zero...  toma-se os  restos
 e tem-se o númer convertido para hexadecimal:
 
+```
   +---------------------------------------------------------------+
   ¦ 1994 / 16     -> Q=124, R=10      -> 10=A                     ¦
   ¦ 124 / 16      -> Q=7, R=12        -> 12=C                     ¦
   ¦ 7 / 16        -> Q=0, R=7         ->  7=7                     ¦
   +---------------------------------------------------------------+
 
+```
     Toma-se entäo os restos de baixo para cima, formando o número em
 hexadecimal. Neste caso, 1994=7CAh
 
@@ -183,16 +196,20 @@ exemplo!)...
 escrever  o númer, multiplicando cada digito pela potência correta,
 levando-se em conta a equivalencia das letras com a base decimal:
 
+```
  +-----------------------------------------------------------------+
  ¦  7CAh = (7 * 16^2) + (C * 16^1) + (A * 16^0) =                  ¦
  ¦         (7 * 16^2) + (12 * 16^1) + (10 * 16^0) =                ¦
  ¦         1792 + 192 + 10 = 1994                                  ¦
  +-----------------------------------------------------------------+
 
+```
+
     As mesmas regras podem  ser  aplicadas  para a base binária (que
 tem apenas dois digitos: 0 e  1).   Por  exemplo,  o  número  12  em
 binário fica:
 
+```
  +-----------------------------------------------------------------+
  ¦  12 / 2      -> Q=6, R=0                                        ¦
  ¦  6 / 2       -> Q=3, R=0                                        ¦
@@ -202,6 +219,7 @@ binário fica:
  ¦  12 = 1100b                                                     ¦
  +-----------------------------------------------------------------+
 
+```
     Cada digito na base binária é conhecido como BIT (Binary digIT -
 ou  digito  binário,  em  inglês)!   Note  o  'b'  no  fim do número
 convertido...
