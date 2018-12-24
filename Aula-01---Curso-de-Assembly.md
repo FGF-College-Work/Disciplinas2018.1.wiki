@@ -159,6 +159,8 @@ representariamos o mesmo númer se tivessemos 16 dedos nas mäos?
 >Primeiro teriamos que obter mais digitos...  0 até 9  näo  säo
       suficientes.   Pegaremos mais 6 letras do alfabeto para suprir
       esta deficiencia.
+
+
 >Segundo,  Tomemos  como  inspiraçäo  um  odômetro (equipamento
       disponível  em  qualquer  automóvel   -   é   o   medidor   de
       quilometragem!):  Quando  o  algarismo mais a direita (o menos
